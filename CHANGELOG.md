@@ -1,19 +1,42 @@
-# 📋 Nhật Ký Phiên Bản (Changelog) — HDAIPro Studio
+# 📋 Nhật Ký Phiên Bản (Changelog) — Hodin
 
-Tài liệu này ghi nhận các tính năng mới, cải tiến hiệu năng và bản vá lỗi chính thức dành cho khách hàng sử dụng **HDAIPro Studio Desktop**.
+Tài liệu này ghi nhận các tính năng mới, cải tiến hiệu năng và bản vá lỗi chính thức dành cho khách hàng sử dụng **Hodin Desktop**.
 
-> Tải phiên bản mới nhất qua CDN tốc độ cao tại [vitinhhoangduc.com/download](https://vitinhhoangduc.com/download) hoặc kho lưu trữ dự phòng [GitHub Releases](https://github.com/MichaelHuy/hdaipro/releases/latest).
+> Tải phiên bản mới nhất qua CDN tốc độ cao tại [vitinhhoangduc.com/download](https://vitinhhoangduc.com/download) hoặc kho lưu trữ dự phòng [GitHub Releases](https://github.com/MichaelHuy/hodin/releases/latest).
 
 ---
+
+## [v1.0.6] — 2026-12-26
+
+### ✨ Điểm Mới (Mới)
+
+- **Diện mạo thương hiệu mới Hodin (biểu tượng lăng kính Nordic Prism H) & tự động chuyển tiếp dữ liệu liền mạch:** Chính thức nâng cấp tên gọi ứng dụng máy tính sang **Hodin** kèm biểu tượng chữ H tạo hình từ các mặt lăng kính ánh xanh – vàng sắc nét trên thanh Dock macOS, Windows và Linux; khi mở ứng dụng lần đầu sau nâng cấp, Hodin tự động chuyển tiếp nguyên vẹn thiết lập cá nhân, thư mục dự án hiện có, mô hình giọng đọc AI ngoại tuyến đã cài và hỗ trợ song song cả liên kết mở nhanh `hodin://` mới lẫn `hdaipro://` thế hệ cũ mà không ghi đè dữ liệu sẵn có.
+- **Cài đặt trọn bộ AI cục bộ 1 chạm ngay lần đầu mở ứng dụng:** Thanh gợi ý gọn ở lần mở đầu tiên cho phép chọn nhanh gói **Whisper Chuẩn nhất (547 MB)** hoặc **Whisper Nhẹ cho máy yếu (181 MB)** để tự động tải nền phần còn thiếu hoặc bỏ qua để dùng ngay bản Cloud (`0 Credit` khi chạy trên máy).
+- **Chọn nhanh 10 phong cách video & tạo câu lệnh Trợ lý AI 1 chạm (`0 Credit`):** Bổ sung thanh phong cách dựng sẵn ở Bước 1 kèm nút sao chép hướng dẫn tối ưu sẵn cho Trợ lý AI cục bộ, đồng thời thêm hướng dẫn kết nối Trợ lý AI 2 luồng dành riêng cho máy **Mac Intel** (kèm gợi ý tăng tốc đồ họa).
+- **Tự động minh họa cảnh, khóa tư liệu cá nhân (Pexels/Pixabay) & mở nhanh kho dự án:** Tự phân tích nội dung từng phân cảnh trong NoVoice Studio để tìm và tải ảnh/video chất lượng cao về máy trạm, hỗ trợ gắn khóa kho tư liệu cá nhân trong Cài Đặt và truy cập nhanh kho dự án qua nút chuyên dụng hoặc phím tắt `Ctrl+O`.
+- **Kết xuất 60 fps, kết nối nhanh YouTube Thương hiệu & chỉ báo cập nhật mới ở thanh bên:** Nâng cấp động cơ xuất video 60 fps mượt mà hơn, tự kế thừa cấu hình xác thực Google sẵn có khi thêm kênh YouTube mới trong Trung Tâm Đa Kênh, theo dõi tiến độ xuất video theo thời gian thực khi điều khiển qua Trợ lý AI cục bộ và hiển thị cảnh báo trực quan khi bản cập nhật hoặc chính sách cập nhật sắp hết hạn.
+- **Hiển thị sắc nét ngay từ khung hình đầu mẫu thẻ hướng dẫn (`Fixed Step Card`):** Giữ độ tương phản tuyệt đối từ giây mở màn, hiển thị sớm phụ đề dẫn nhập và hỗ trợ tùy chỉnh độ rộng lề khung thẻ cho cả bố cục dọc cao lẫn toàn màn hình.
+
+### 🛠️ Đã Sửa
+
+- **Chuẩn hóa âm thanh 4 lớp chống rè & tự hạ nhạc nền khi có giọng đọc:** Làm sạch toàn bộ 70 hiệu ứng âm thanh chuẩn 48 kHz không bị vỡ tiếng, đặt lại mức âm lượng mặc định an toàn, giữ nguyên trạng thái tắt tiếng khi lưu dự án và chuẩn hóa âm lượng đầu ra `-14.0 LUFS / -1.0 dBTP`.
+- **Đồng bộ nạp & lưu dự án cục bộ trong NoVoice Studio:** Chuẩn hóa lưu trữ gốc trên ứng dụng máy tính giúp thao tác chọn tư liệu cảnh, lưu nháp và khôi phục dự án hoạt động mượt mà ngay cả khi không phụ thuộc kết nối web.
+- **Tách bạch rõ trạng thái giọng đọc cục bộ & đám mây kèm thẻ nhắc cài đặt 1 chạm:** Khi chọn giọng VieNeu 48 kHz trên máy chưa cài mô hình ngoại tuyến, ứng dụng hiện thẻ nhắc gọn dẫn thẳng tới trình cài đặt tự động trong Bác Sĩ Hệ Thống để tránh nhầm lẫn với chế độ đám mây.
+- **Ổn định đóng gói & khởi chạy phiên bản dành cho Mac Intel (`x64`):** Khắc phục triệt để tình trạng lẫn thành phần phụ trợ khác kiến trúc khi tạo gói Mac Intel từ máy Apple Silicon, đảm bảo bộ cài Mac Intel hoạt động đồng nhất.
+
+### 🔄 Thay Đổi
+
+- **Siết chặt bảo mật cập nhật tự động đa nền tảng:** Bổ sung xác thực chữ ký số cho chính sách phát hành, kiểm tra an toàn gói ứng dụng macOS trước khi giải nén (chặn liên kết giả mạo) và sẵn sàng cổng hậu kiểm chữ ký Authenticode khi phân phối bộ cài Windows có chứng chỉ số.
+- **Tăng cường bảo vệ luồng tải tư liệu & giới hạn quyền theo từng tác vụ:** Kiểm tra khuôn dữ liệu đầu vào nghiêm ngặt trước khi lưu xuống ổ cứng và giới hạn phạm vi truy cập của từng trợ lý AI cục bộ để bảo vệ an toàn dữ liệu dự án.
 
 ## [v1.0.5] — 2026-12-18
 
 ### ✨ Điểm Mới (Mới)
 
 - **Tải Nhanh Kênh Đôi CDN & Tải Song Song Đa Luồng (Auto-Update + Cài Đặt):** Kích hoạt kênh phân phối tốc độ cao Cloudflare R2 Edge CDN làm nguồn ưu tiên kèm dự phòng GitHub Mirror cho hệ thống tự động cập nhật và trình cài đặt nhanh trên macOS; bổ sung cơ chế tải song song **4 luồng HTTP Range** trong bộ tự động cập nhật macOS và **8 luồng HTTP Range** trong trình cài đặt nhanh (kèm tự nối lại đúng vị trí nếu rớt mạng) để rút ngắn đáng kể thời gian tải bộ cài đặt.
-- **Cổng Tải Xuống Kênh Đôi & Khởi Tạo Dự Án Trực Tiếp Qua Liên Kết Trợ Lý AI (`0 Credit`):** Bảng tải xuống và hộp thoại đối chiếu mã băm `SHA-256` đồng bộ song song 2 đường dẫn tải (CDN tốc độ cao + GitHub Mirror) cho cả **4 nền tảng** (**macOS Apple Silicon**, **macOS Intel**, **Windows 10/11**, **Linux `.deb` / `.AppImage`**); nút liên kết Trợ Lý AI ngay từ màn hình Tạo mới tạo liên kết `hdaipro://` chế độ khởi tạo giúp trợ lý AI cục bộ nhận diện chính xác phân hệ đang mở và hướng dẫn dựng video từ chủ đề, kịch bản hoặc đường link.
-- **Tự Động Lưu Bản Nháp & Chế Độ Trợ Lý AI Phân Tích Trước Khi Sửa (`0 Credit`):** Khi sao chép liên kết chia sẻ `hdaipro://` từ các xưởng dựng video, ứng dụng tự động lưu đầy đủ các bước đang chỉnh sửa chưa lưu để trợ lý AI đọc đúng trạng thái mới nhất; đồng thời bổ sung quy trình **Phân Tích & Tư Vấn Trước Khi Sửa** (đọc kiểm định 3 cổng và đề xuất 3–5 phương án nâng cấp để bạn chọn trước khi áp dụng) cùng thông báo hướng dẫn kết nối nhanh 1 chạm khi chưa ghép nối trợ lý AI.
-- **Nhận Kịch Bản Video Bán Hàng Từ Web Qua Liên Kết Sâu & Bảng Nhớ Tạm (`0 Credit`):** Hỗ trợ mở thẳng kịch bản sản phẩm từ trang xu hướng trên web về xưởng Video Bán Hàng qua liên kết `hdaipro://` hoặc tự động nhận diện an toàn đúng định dạng mã kịch bản `TP-XXXXXX` trong bảng nhớ tạm (chỉ lọc đúng mã kịch bản, không chuyển tiếp nội dung khác) để khôi phục nhanh vào bảng phân cảnh với `0 Credit`.
+- **Cổng Tải Xuống Kênh Đôi & Khởi Tạo Dự Án Trực Tiếp Qua Liên Kết Trợ Lý AI (`0 Credit`):** Bảng tải xuống và hộp thoại đối chiếu mã băm `SHA-256` đồng bộ song song 2 đường dẫn tải (CDN tốc độ cao + GitHub Mirror) cho cả **4 nền tảng** (**macOS Apple Silicon**, **macOS Intel**, **Windows 10/11**, **Linux `.deb` / `.AppImage`**); nút liên kết Trợ Lý AI ngay từ màn hình Tạo mới tạo liên kết `hodin://` chế độ khởi tạo giúp trợ lý AI cục bộ nhận diện chính xác phân hệ đang mở và hướng dẫn dựng video từ chủ đề, kịch bản hoặc đường link.
+- **Tự Động Lưu Bản Nháp & Chế Độ Trợ Lý AI Phân Tích Trước Khi Sửa (`0 Credit`):** Khi sao chép liên kết chia sẻ `hodin://` từ các xưởng dựng video, ứng dụng tự động lưu đầy đủ các bước đang chỉnh sửa chưa lưu để trợ lý AI đọc đúng trạng thái mới nhất; đồng thời bổ sung quy trình **Phân Tích & Tư Vấn Trước Khi Sửa** (đọc kiểm định 3 cổng và đề xuất 3–5 phương án nâng cấp để bạn chọn trước khi áp dụng) cùng thông báo hướng dẫn kết nối nhanh 1 chạm khi chưa ghép nối trợ lý AI.
+- **Nhận Kịch Bản Video Bán Hàng Từ Web Qua Liên Kết Sâu & Bảng Nhớ Tạm (`0 Credit`):** Hỗ trợ mở thẳng kịch bản sản phẩm từ trang xu hướng trên web về xưởng Video Bán Hàng qua liên kết `hodin://` hoặc tự động nhận diện an toàn đúng định dạng mã kịch bản `TP-XXXXXX` trong bảng nhớ tạm (chỉ lọc đúng mã kịch bản, không chuyển tiếp nội dung khác) để khôi phục nhanh vào bảng phân cảnh với `0 Credit`.
 
 ### 🛠️ Đã Sửa
 
@@ -88,7 +111,7 @@ Tài liệu này ghi nhận các tính năng mới, cải tiến hiệu năng v�
 ## [v0.1.0] — 2026-11-27
 
 ### ✨ Tính năng nổi bật
-- **Ra mắt phiên bản đầu tiên HDAIPro Studio Desktop (`v0.1.0`)** trên 3 kiến trúc chính: macOS (Apple Silicon M1–M4), macOS (Intel x64) và Windows 10/11 (64-bit).
+- **Ra mắt phiên bản đầu tiên Hodin Desktop (`v0.1.0`)** trên 3 kiến trúc chính: macOS (Apple Silicon M1–M4), macOS (Intel x64) và Windows 10/11 (64-bit).
 - **AI Video Studio & NoVoice Viral Studio:** Hệ thống biên tập kịch bản, dựng Storyboard trực quan, xem trước thời gian thực (Live Preview) và kết xuất video chuẩn mạng xã hội (`9:16` / `16:9`) tốc độ cao.
 - **Audio Maker & Trình Cài Đặt VieNeu Offline Dễ Dùng:** Tổng hợp giọng đọc AI tiếng Việt & đa ngôn ngữ 48kHz ngay trên máy tính cá nhân, tích hợp trình hướng dẫn cài đặt trực quan từng bước cho người không rành công nghệ.
 - **Veo 3 & Xưởng Phim Điện Ảnh:** Không gian sản xuất video điện ảnh nhiều phân cảnh giữ đồng nhất nhân vật, hòa âm đa lớp và kết xuất phim liền mạch.
