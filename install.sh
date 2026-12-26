@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # Bundled offline fallback; release-version.js keeps this aligned with package.json.
-DEFAULT_RELEASE_TAG="v1.0.5"
+DEFAULT_RELEASE_TAG="v1.0.6"
 
 TMP_DIR=""
 cleanup_tmp_dir() {
@@ -13,7 +13,7 @@ cleanup_tmp_dir() {
 trap cleanup_tmp_dir EXIT
 
 github_release_base() {
-  printf 'https://github.com/MichaelHuy/hdaipro/releases/download/%s' "$1"
+  printf 'https://github.com/MichaelHuy/hodin/releases/download/%s' "$1"
 }
 
 read_content_length() {
@@ -39,7 +39,7 @@ select_fastest_release_base() {
   local asset="$2"
   local github_base r2_base r2_speed_file github_speed_file r2_speed github_speed
   github_base="$(github_release_base "$tag")"
-  r2_base="${HDAIPRO_RELEASE_DOWNLOAD_BASE:-}"
+  r2_base="${HODIN_RELEASE_DOWNLOAD_BASE:-${HDAIPRO_RELEASE_DOWNLOAD_BASE:-}}"
   r2_base="${r2_base%/}"
   if [ -z "$r2_base" ]; then
     r2_base="https://releases.vitinhhoangduc.com/desktop/releases/${tag}"
@@ -178,12 +178,13 @@ download_parallel_ranges() {
 }
 
 main() {
-  local APP_NAME="HDAIPro Studio"
-  local REPO="MichaelHuy/hdaipro"
+  local APP_NAME="Hodin"
+  local REPO="MichaelHuy/hodin"
   local INSTALL_DIR="/Applications"
   local TARGET_APP="${INSTALL_DIR}/${APP_NAME}.app"
 
-  if [ "$(uname -s)" != "Darwin" ] && [ "${HDAIPRO_VERIFY_ONLY:-0}" != "1" ]; then
+  local VERIFY_ONLY="${HODIN_VERIFY_ONLY:-${HDAIPRO_VERIFY_ONLY:-0}}"
+  if [ "$(uname -s)" != "Darwin" ] && [ "${VERIFY_ONLY}" != "1" ]; then
     echo "❌ Script này chỉ dành cho macOS. Vui lòng tải bản Windows/Linux tại:"
     echo "   https://github.com/${REPO}/releases/latest"
     exit 1
@@ -197,13 +198,14 @@ main() {
   fi
 
   local TARGET_ARCH
-  if [ -n "${HDAIPRO_TARGET_ARCH:-}" ]; then
-    case "${HDAIPRO_TARGET_ARCH}" in
+  local REQUESTED_ARCH="${HODIN_TARGET_ARCH:-${HDAIPRO_TARGET_ARCH:-}}"
+  if [ -n "${REQUESTED_ARCH}" ]; then
+    case "${REQUESTED_ARCH}" in
       arm64|x64)
-        TARGET_ARCH="${HDAIPRO_TARGET_ARCH}"
+        TARGET_ARCH="${REQUESTED_ARCH}"
         ;;
       *)
-        echo "❌ Kiến trúc mục tiêu không hợp lệ: ${HDAIPRO_TARGET_ARCH}"
+        echo "❌ Kiến trúc mục tiêu không hợp lệ: ${REQUESTED_ARCH}"
         exit 1
         ;;
     esac
@@ -216,9 +218,9 @@ main() {
   TMP_DIR="$(mktemp -d)"
 
   # Phân giải tag phiên bản bất biến một lần duy nhất (chống lệch phiên bản giữa bộ cài .zip và SHA256SUMS.txt)
-  local CUSTOM_BASE="${HDAIPRO_RELEASE_DOWNLOAD_BASE:-}"
+  local CUSTOM_BASE="${HODIN_RELEASE_DOWNLOAD_BASE:-${HDAIPRO_RELEASE_DOWNLOAD_BASE:-}}"
   CUSTOM_BASE="${CUSTOM_BASE%/}"
-  local RELEASE_TAG="${HDAIPRO_VERSION:-}"
+  local RELEASE_TAG="${HODIN_VERSION:-${HDAIPRO_VERSION:-}}"
   RELEASE_TAG="${RELEASE_TAG#v}"
   if [ -z "$RELEASE_TAG" ] && [[ "$CUSTOM_BASE" =~ /releases/(v[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z._-]+)?)$ ]]; then
     RELEASE_TAG="${BASH_REMATCH[1]#v}"
@@ -249,7 +251,7 @@ main() {
   GITHUB_BASE="$(github_release_base "$RELEASE_TAG")"
   echo "🔍 Đang chuẩn bị tải ${APP_NAME} ${RELEASE_TAG} cho macOS (${TARGET_ARCH})..."
 
-  local STATIC_ZIP_NAME="HDAIPro-Studio-mac-${TARGET_ARCH}.zip"
+  local STATIC_ZIP_NAME="Hodin-mac-${TARGET_ARCH}.zip"
   local DOWNLOAD_BASE
   DOWNLOAD_BASE="$(select_fastest_release_base "$RELEASE_TAG" "$STATIC_ZIP_NAME")"
   local DOWNLOAD_URL="${DOWNLOAD_BASE}/${STATIC_ZIP_NAME}"
@@ -331,7 +333,7 @@ main() {
   fi
   echo "🔒 Đã xác thực toàn vẹn SHA-256 (${ACTUAL_SHA256:0:12}...)"
 
-  if [ "${HDAIPRO_VERIFY_ONLY:-0}" = "1" ]; then
+  if [ "${VERIFY_ONLY}" = "1" ]; then
     exit 0
   fi
 
@@ -347,19 +349,21 @@ main() {
   fi
 
   # Đóng ứng dụng nếu đang chạy và chờ thoát hoàn toàn trước khi ghi đè
-  if pgrep -x "$APP_NAME" >/dev/null 2>&1; then
-    echo "🔄 Đang đóng ${APP_NAME} đang chạy để cập nhật..."
-    pkill -x "$APP_NAME" >/dev/null 2>&1 || true
-    local waited=0
-    while pgrep -x "$APP_NAME" >/dev/null 2>&1 && [ "$waited" -lt 10 ]; do
-      sleep 0.5
-      waited=$((waited + 1))
-    done
-    if pgrep -x "$APP_NAME" >/dev/null 2>&1; then
-      pkill -KILL -x "$APP_NAME" >/dev/null 2>&1 || true
-      sleep 0.5
+  for PROC_NAME in "$APP_NAME" "HDAIPro Studio"; do
+    if pgrep -x "$PROC_NAME" >/dev/null 2>&1; then
+      echo "🔄 Đang đóng ${PROC_NAME} đang chạy để cập nhật..."
+      pkill -x "$PROC_NAME" >/dev/null 2>&1 || true
+      local waited=0
+      while pgrep -x "$PROC_NAME" >/dev/null 2>&1 && [ "$waited" -lt 10 ]; do
+        sleep 0.5
+        waited=$((waited + 1))
+      done
+      if pgrep -x "$PROC_NAME" >/dev/null 2>&1; then
+        pkill -KILL -x "$PROC_NAME" >/dev/null 2>&1 || true
+        sleep 0.5
+      fi
     fi
-  fi
+  done
 
   echo "📂 Đang cài đặt vào ${TARGET_APP}..."
   if [ -w "$INSTALL_DIR" ] && { [ ! -e "$TARGET_APP" ] || [ -w "$TARGET_APP" ]; }; then
