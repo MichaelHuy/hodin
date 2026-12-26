@@ -1,42 +1,42 @@
 <div align="center">
 
-<img src="https://vitinhhoangduc.com/images/desktop/hdaipro-icon.png" alt="HDAIPro Studio Logo" width="96" height="96" />
+<img src="https://vitinhhoangduc.com/images/desktop/hodin-icon.png" alt="Hodin Logo" width="96" height="96" />
 
-# HDAIPro Studio
+# Hodin
 
 **Phần mềm Sản xuất Video Ngắn Viral 9:16, Phòng Thu Giọng Đọc AI VieNeu 48kHz & Xưởng Phim Đa Tập trên Windows, macOS & Linux**
 
-<kbd>Phiên bản: v1.0.5</kbd> &nbsp; <kbd>Phát hành: 2026-12-18</kbd> &nbsp; <kbd>macOS Silicon (M1+) & Intel (x64)</kbd> &nbsp; <kbd>Windows 10/11 (64-bit)</kbd> &nbsp; <kbd>Linux 64-bit (.deb / .AppImage)</kbd> &nbsp; <kbd>SHA-256 Verified</kbd>
+<kbd>Phiên bản: v1.0.6</kbd> &nbsp; <kbd>Phát hành: 2026-12-26</kbd> &nbsp; <kbd>macOS Silicon (M1+) & Intel (x64)</kbd> &nbsp; <kbd>Windows 10/11 (64-bit)</kbd> &nbsp; <kbd>Linux 64-bit (.deb / .AppImage)</kbd> &nbsp; <kbd>SHA-256 Verified</kbd>
 
 [**📥 Tải Tự Động Theo Máy**](https://vitinhhoangduc.com/download) • [**💎 Bảng Giá & Gói Dịch Vụ**](https://vitinhhoangduc.com/pricing) • [**📋 Nhật Ký Phiên Bản**](./CHANGELOG.md) • [**🛡️ Xác Thực SHA-256**](./SECURITY.md)
 
 <br />
 
-<img src="https://vitinhhoangduc.com/images/desktop/hdaipro-hero-video-studio.png" alt="Giao diện HDAIPro Studio — NoVoice Video Chữ Động Viral 9:16 & Live Preview" width="100%" />
+<img src="https://vitinhhoangduc.com/images/desktop/hodin-hero-video-studio.png" alt="Giao diện Hodin — NoVoice Video Chữ Động Viral 9:16 & Live Preview" width="100%" />
 
-<sub><em>Giao diện thực tế <strong>HDAIPro Studio v1.0.5</strong> — Tích hợp động cơ giọng đọc <strong>VieNeu-TTS 48kHz Offline</strong> &amp; kết xuất phần cứng GPU Metal / CUDA.</em></sub>
+<sub><em>Giao diện thực tế <strong>Hodin v1.0.6</strong> — Tích hợp động cơ giọng đọc <strong>VieNeu-TTS 48kHz Offline</strong> &amp; kết xuất phần cứng GPU Metal / CUDA.</em></sub>
 
 </div>
 
 ---
 
-> **Lưu ý Bản quyền Thương mại:** Kho lưu trữ này là **Cổng Phân Phối Bộ Cài Đặt & Thông Báo Phiên Bản Chính Thức** của phần mềm thương mại **HDAIPro Studio** do **CÔNG TY TNHH DỊCH VỤ PHẦN MỀM HOÀNG ĐỨC** (thương hiệu **Vi Tính Hoàng Đức** • MST: `4300924754`) phát triển và sở hữu bản quyền. Kho này chỉ cung cấp gói cài đặt nhị phân đã đóng gói bảo mật, mã băm xác thực toàn vẹn `SHA-256` và tài liệu hướng dẫn cho khách hàng — không công khai mã nguồn sản phẩm.
+> **Lưu ý Bản quyền Thương mại:** Kho lưu trữ này là **Cổng Phân Phối Bộ Cài Đặt & Thông Báo Phiên Bản Chính Thức** của phần mềm thương mại **Hodin** do **CÔNG TY TNHH DỊCH VỤ PHẦN MỀM HOÀNG ĐỨC** (thương hiệu **Vi Tính Hoàng Đức** • MST: `4300924754`) phát triển và sở hữu bản quyền. Kho này chỉ cung cấp gói cài đặt nhị phân đã đóng gói bảo mật, mã băm xác thực toàn vẹn `SHA-256` và tài liệu hướng dẫn cho khách hàng — không công khai mã nguồn sản phẩm.
 
 ---
 
-## 📥 Tải Xuống Phiên Bản Chính Thức (`v1.0.5`)
+## 📥 Tải Xuống Phiên Bản Chính Thức (`v1.0.6`)
 
 Bạn có thể tải trực tiếp gói cài đặt phù hợp với máy tính của mình từ bảng dưới đây (**Link 1 · CDN Tốc Độ Cao** khuyên dùng để tải trong vài giây, kèm **Link 2 · Link Thay Thế GitHub Mirror** dự phòng khi mạng nội bộ chặn CDN) hoặc mở [Trang Tải Tự Động Nhận Diện Hệ Điều Hành](https://vitinhhoangduc.com/download):
 
 | Hệ Điều Hành / Kiến Trúc | Link 1 · CDN Tốc Độ Cao (Khuyên dùng) | Link 2 · Link Thay Thế (GitHub Mirror) | Ghi Chú |
 | :--- | :--- | :--- | :--- |
-| 🪟 **Windows 10 / 11 (64-bit Installer)** | [**⚡ Tải nhanh CDN (.exe)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.5/HDAIPro-Studio-win-x64.exe) | [Link thay thế GitHub (.exe)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.5/HDAIPro-Studio-win-x64.exe) | Trình cài đặt chuẩn NSIS hỗ trợ cập nhật tự động |
-| 🍏 **macOS (Apple Silicon · từ M1 trở lên)** | [**⚡ Tải nhanh CDN (.dmg)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.5/HDAIPro-Studio-mac-arm64.dmg) | [Link thay thế GitHub (.dmg)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.5/HDAIPro-Studio-mac-arm64.dmg) | Tối ưu phần cứng GPU Metal tốc độ cao |
-| 💻 **macOS (Chip Intel Core i5 / i7 / i9)** | [**⚡ Tải nhanh CDN (.dmg)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.5/HDAIPro-Studio-mac-x64.dmg) | [Link thay thế GitHub (.dmg)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.5/HDAIPro-Studio-mac-x64.dmg) | Dành cho MacBook / iMac chip Intel 64-bit (macOS 13+) |
-| 🐧 **Linux Ubuntu / Debian / Mint (64-bit)** | [**⚡ Tải nhanh CDN (.deb)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.5/HDAIPro-Studio-linux-x64.deb) | [Link thay thế GitHub (.deb)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.5/HDAIPro-Studio-linux-x64.deb) | Gói `.deb` cài đặt chuẩn APT khuyên dùng |
-| 🐧 **Linux Portable (64-bit AppImage)** | [**⚡ Tải nhanh CDN (.AppImage)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.5/HDAIPro-Studio-linux-x64.AppImage) | [Link thay thế GitHub (.AppImage)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.5/HDAIPro-Studio-linux-x64.AppImage) | Gói `.AppImage` độc lập chạy ngay |
+| 🪟 **Windows 10 / 11 (64-bit Installer)** | [**⚡ Tải nhanh CDN (.exe)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.6/Hodin-win-x64.exe) | [Link thay thế GitHub (.exe)](https://github.com/MichaelHuy/hodin/releases/download/v1.0.6/Hodin-win-x64.exe) | Trình cài đặt chuẩn NSIS hỗ trợ cập nhật tự động |
+| 🍏 **macOS (Apple Silicon · từ M1 trở lên)** | [**⚡ Tải nhanh CDN (.dmg)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.6/Hodin-mac-arm64.dmg) | [Link thay thế GitHub (.dmg)](https://github.com/MichaelHuy/hodin/releases/download/v1.0.6/Hodin-mac-arm64.dmg) | Tối ưu phần cứng GPU Metal tốc độ cao |
+| 💻 **macOS (Chip Intel Core i5 / i7 / i9)** | [**⚡ Tải nhanh CDN (.dmg)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.6/Hodin-mac-x64.dmg) | [Link thay thế GitHub (.dmg)](https://github.com/MichaelHuy/hodin/releases/download/v1.0.6/Hodin-mac-x64.dmg) | Dành cho MacBook / iMac chip Intel 64-bit (macOS 13+) |
+| 🐧 **Linux Ubuntu / Debian / Mint (64-bit)** | [**⚡ Tải nhanh CDN (.deb)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.6/Hodin-linux-x64.deb) | [Link thay thế GitHub (.deb)](https://github.com/MichaelHuy/hodin/releases/download/v1.0.6/Hodin-linux-x64.deb) | Gói `.deb` cài đặt chuẩn APT khuyên dùng |
+| 🐧 **Linux Portable (64-bit AppImage)** | [**⚡ Tải nhanh CDN (.AppImage)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.6/Hodin-linux-x64.AppImage) | [Link thay thế GitHub (.AppImage)](https://github.com/MichaelHuy/hodin/releases/download/v1.0.6/Hodin-linux-x64.AppImage) | Gói `.AppImage` độc lập chạy ngay |
 
-🔗 **Lịch sử phiên bản & Bảng mã băm xác thực (`SHA256SUMS.txt`):** [**Link 1 · SHA256SUMS.txt (CDN)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.5/SHA256SUMS.txt) • [Link 2 · SHA256SUMS.txt (GitHub Mirror)](https://github.com/MichaelHuy/hdaipro/releases/download/v1.0.5/SHA256SUMS.txt) • [Danh sách Releases](https://github.com/MichaelHuy/hdaipro/releases) • [CHANGELOG.md](./CHANGELOG.md)
+🔗 **Lịch sử phiên bản & Bảng mã băm xác thực (`SHA256SUMS.txt`):** [**Link 1 · SHA256SUMS.txt (CDN)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.6/SHA256SUMS.txt) • [Link 2 · SHA256SUMS.txt (GitHub Mirror)](https://github.com/MichaelHuy/hodin/releases/download/v1.0.6/SHA256SUMS.txt) • [Danh sách Releases](https://github.com/MichaelHuy/hodin/releases) • [CHANGELOG.md](./CHANGELOG.md)
 
 ---
 
@@ -44,19 +44,19 @@ Bạn có thể tải trực tiếp gói cài đặt phù hợp với máy tính
 
 ### 🪟 Trên Windows 10 / 11 — 3 thao tác mở bộ cài lần đầu trong 10 giây
 
-Do bộ cài `HDAIPro-Studio-win-x64.exe` được phân phối qua CDN Edge và GitHub mirror chính thức (cài gọn trong thư mục người dùng không đòi quyền Quản trị viên Admin và công khai mã toàn vẹn `SHA-256`), ở lần tải và mở đầu tiên bạn thực hiện theo **3 bước ngắn** (**1 lần duy nhất** lúc cài đặt):
+Do bộ cài `Hodin-win-x64.exe` được phân phối qua CDN Edge và GitHub mirror chính thức (cài gọn trong thư mục người dùng không đòi quyền Quản trị viên Admin và công khai mã toàn vẹn `SHA-256`), ở lần tải và mở đầu tiên bạn thực hiện theo **3 bước ngắn** (**1 lần duy nhất** lúc cài đặt):
 
-1. **Trên thanh tải xuống Microsoft Edge / Chrome (nếu hỏi xác nhận):** Bấm biểu tượng dấu 3 chấm `⋯` cạnh tên tệp `HDAIPro-Studio-win-x64.exe` ở góc phải trình duyệt → chọn **Giữ (`Keep`)** → **Hiển thị thêm (`Show more`)** → **Vẫn giữ (`Keep anyway`)**.
+1. **Trên thanh tải xuống Microsoft Edge / Chrome (nếu hỏi xác nhận):** Bấm biểu tượng dấu 3 chấm `⋯` cạnh tên tệp `Hodin-win-x64.exe` ở góc phải trình duyệt → chọn **Giữ (`Keep`)** → **Hiển thị thêm (`Show more`)** → **Vẫn giữ (`Keep anyway`)**.
 2. **Mở khóa hộp thoại xanh Windows SmartScreen (nếu xuất hiện `"Windows protected your PC"` / *"Windows đã bảo vệ PC của bạn"*):**
 
 | Bước | Giao Diện Windows Tiếng Anh | Giao Diện Windows Tiếng Việt | Thao Tác Thực Hiện |
 | :--- | :--- | :--- | :--- |
 | **Bước 1 / 2** | Nhấn chữ gạch chân **`More info`** | Nhấn chữ gạch chân **`Thông tin thêm`** | Nằm ngay bên dưới dòng mô tả cảnh báo ở góc trái (khoan bấm nút *Don't run* / *Không chạy*). |
-| **Bước 2 / 2** | Nhấn nút **`Run anyway`** | Nhấn nút **`Vẫn chạy`** | Sau khi tên tệp `HDAIPro-Studio-win-x64.exe` hiện ra, nhấn nút ở góc dưới để mở trình cài đặt bình thường. |
+| **Bước 2 / 2** | Nhấn nút **`Run anyway`** | Nhấn nút **`Vẫn chạy`** | Sau khi tên tệp `Hodin-win-x64.exe` hiện ra, nhấn nút ở góc dưới để mở trình cài đặt bình thường. |
 
 3. **Hoàn tất cài đặt & Đăng nhập miễn phí:** Nhấn **`Install`** → **`Finish`** để tự mở ứng dụng và tạo biểu tượng ngoài màn hình Desktop, sau đó bấm **Đăng Nhập Bằng Trình Duyệt Web** (hoặc tạo tài khoản miễn phí `0đ`, dùng chung tối đa trên 3 máy tính).
 
-> 💡 **Xem hình mô phỏng hộp thoại xanh trực quan 2 bước:** Truy cập trực tiếp mục hướng dẫn có hình minh họa song ngữ trên trang tải chính thức tại [Trang Hướng Dẫn Mở Windows SmartScreen](https://vitinhhoangduc.com/download#windows-smartscreen-guide). Các lần mở **HDAIPro Studio** tiếp theo từ màn hình Desktop hoặc Start Menu sẽ vào thẳng ứng dụng ngay lập tức.
+> 💡 **Xem hình mô phỏng hộp thoại xanh trực quan 2 bước:** Truy cập trực tiếp mục hướng dẫn có hình minh họa song ngữ trên trang tải chính thức tại [Trang Hướng Dẫn Mở Windows SmartScreen](https://vitinhhoangduc.com/download#windows-smartscreen-guide). Các lần mở **Hodin** tiếp theo từ màn hình Desktop hoặc Start Menu sẽ vào thẳng ứng dụng ngay lập tức.
 
 ### 🍏 Trên macOS 13 / 14 / 15+ — Cài nhanh 1 dòng lệnh hoặc kéo `.dmg`
 
@@ -66,34 +66,34 @@ Do bộ cài `HDAIPro-Studio-win-x64.exe` được phân phối qua CDN Edge và
   ```
   *Link lệnh thay thế qua GitHub Mirror (nếu mạng doanh nghiệp chặn tên miền CDN):*
   ```bash
-  curl -fsSL https://raw.githubusercontent.com/MichaelHuy/hdaipro/main/install.sh | bash
+  curl -fsSL https://raw.githubusercontent.com/MichaelHuy/hodin/main/install.sh | bash
   ```
-  Trình cài đặt sẽ tự động nhận diện kiến trúc máy Mac — Apple Silicon (`arm64`) hoặc Intel (`x64`) — tải đa luồng 8 kênh song song, đối chiếu mã băm an toàn `SHA-256` (Fail-Closed), cài đặt vào `/Applications/HDAIPro Studio.app` và khởi chạy ứng dụng.
-* **Cách 2 (Nếu đã tải thủ công tệp `.dmg`):** Kéo **HDAIPro Studio** vào thư mục `Applications` (toàn bộ FFmpeg & Remotion đã đóng gói sẵn, bạn **không cần cài đặt Xcode Command Line Tools ~2 GB**). Trên macOS 14 / 15+ (Sequoia), nếu hệ thống hỏi xác nhận Gatekeeper lần đầu, vào **System Settings → Privacy & Security → Open Anyway** hoặc gỡ cờ cách ly nhanh trong **Terminal**:
+  Trình cài đặt sẽ tự động nhận diện kiến trúc máy Mac — Apple Silicon (`arm64`) hoặc Intel (`x64`) — tải đa luồng 8 kênh song song, đối chiếu mã băm an toàn `SHA-256` (Fail-Closed), cài đặt vào `/Applications/Hodin.app` và khởi chạy ứng dụng.
+* **Cách 2 (Nếu đã tải thủ công tệp `.dmg`):** Kéo **Hodin** vào thư mục `Applications` (toàn bộ FFmpeg & Remotion đã đóng gói sẵn, bạn **không cần cài đặt Xcode Command Line Tools ~2 GB**). Trên macOS 14 / 15+ (Sequoia), nếu hệ thống hỏi xác nhận Gatekeeper lần đầu, vào **System Settings → Privacy & Security → Open Anyway** hoặc gỡ cờ cách ly nhanh trong **Terminal**:
   ```bash
-  xattr -cr "/Applications/HDAIPro Studio.app"
+  xattr -cr "/Applications/Hodin.app"
   ```
-* **Vì sao macOS có 2 bộ cài riêng (`mac-arm64.dmg` & `mac-x64.dmg`)?** Thay vì gộp chung Universal Fat Binary làm phình bộ cài lên hơn `325 MB`, HDAIPro Studio đóng gói tách biệt từng kiến trúc (`0 MB` phình thừa), giúp tiết kiệm `~140 MB` băng thông tải về và `~336 MB` ổ cứng SSD sau giải nén.
+* **Vì sao macOS có 2 bộ cài riêng (`mac-arm64.dmg` & `mac-x64.dmg`)?** Thay vì gộp chung Universal Fat Binary làm phình bộ cài lên hơn `325 MB`, Hodin đóng gói tách biệt từng kiến trúc (`0 MB` phình thừa), giúp tiết kiệm `~140 MB` băng thông tải về và `~336 MB` ổ cứng SSD sau giải nén.
 
 ### 🐧 Trên Linux Desktop (Ubuntu 22.04+ / Debian 12+ / Linux Mint 64-bit)
 
-* **Cách 1 (Khuyên dùng trên Ubuntu / Debian / Mint — gói `.deb`):** Cài đặt bằng `sudo apt update && sudo apt install -y ./HDAIPro-Studio-linux-x64.deb` để tự động đồng bộ thư viện hệ thống và tạo biểu tượng trong trình đơn ứng dụng.
-* **Cách 2 (Chạy độc lập — gói `.AppImage`):** Cấp quyền thực thi cho `HDAIPro-Studio-linux-x64.AppImage` rồi mở trực tiếp. Trên Ubuntu 24.04+, cài thêm `libfuse2t64` nếu thiếu FUSE v2 (hoặc ưu tiên dùng gói `.deb`).
+* **Cách 1 (Khuyên dùng trên Ubuntu / Debian / Mint — gói `.deb`):** Cài đặt bằng `sudo apt update && sudo apt install -y ./Hodin-linux-x64.deb` để tự động đồng bộ thư viện hệ thống và tạo biểu tượng trong trình đơn ứng dụng.
+* **Cách 2 (Chạy độc lập — gói `.AppImage`):** Cấp quyền thực thi cho `Hodin-linux-x64.AppImage` rồi mở trực tiếp. Trên Ubuntu 24.04+, cài thêm `libfuse2t64` nếu thiếu FUSE v2 (hoặc ưu tiên dùng gói `.deb`).
 
 ---
 
-## 📸 Khám Phá Các Phân Hệ Chủ Lực Trên HDAIPro Studio
+## 📸 Khám Phá Các Phân Hệ Chủ Lực Trên Hodin
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://vitinhhoangduc.com/images/desktop/hdaipro-vieneu-tts-48khz.png" alt="Phòng Thu Giọng Đọc AI VieNeu 48kHz" width="100%" />
+      <img src="https://vitinhhoangduc.com/images/desktop/hodin-vieneu-tts-48khz.png" alt="Phòng Thu Giọng Đọc AI VieNeu 48kHz" width="100%" />
       <br />
       <strong>🎙️ Phòng Thu Giọng Đọc AI VieNeu 48kHz (0đ API)</strong>
       <p>Tổng hợp đơn thoại &amp; hội thoại phân vai đa vùng miền Bắc – Trung – Nam ngay trên GPU/CPU cục bộ, hỗ trợ chèn thẻ cảm xúc tự nhiên (<code>[cười]</code>, <code>[thở dài]</code>, <code>[hắng giọng]</code>).</p>
     </td>
     <td width="50%" valign="top">
-      <img src="https://vitinhhoangduc.com/images/desktop/hdaipro-film-veo3-studio.png" alt="Xưởng Phim Đa Tập & Veo 3 Cinema Studio" width="100%" />
+      <img src="https://vitinhhoangduc.com/images/desktop/hodin-film-veo3-studio.png" alt="Xưởng Phim Đa Tập & Veo 3 Cinema Studio" width="100%" />
       <br />
       <strong>🎞️ Xưởng Phim Đa Tập &amp; Veo 3 Cinema Studio</strong>
       <p>Quản lý dự án phim dài tập theo hồi kịch, khóa đồng nhất ngoại hình nhân vật bằng UUID, hòa âm 3 lớp chuẩn điện ảnh và kết xuất Master MP4 1080p.</p>
@@ -105,26 +105,28 @@ Do bộ cài `HDAIPro-Studio-win-x64.exe` được phân phối qua CDN Edge và
 
 ---
 
-## ✨ Điểm Nổi Bật Trong Bản Chính Thức v1.0.5 & Kích Hoạt AI 1 Chạm
+## ✨ Điểm Nổi Bật Trong Bản Chính Thức v1.0.6 & Kích Hoạt AI 1 Chạm
 
 ### ✨ Điểm Mới (Mới)
 
-- **Tải Nhanh Kênh Đôi CDN & Tải Song Song Đa Luồng (Auto-Update + Cài Đặt):** Kích hoạt kênh phân phối tốc độ cao Cloudflare R2 Edge CDN làm nguồn ưu tiên kèm dự phòng GitHub Mirror cho hệ thống tự động cập nhật và trình cài đặt nhanh trên macOS; bổ sung cơ chế tải song song **4 luồng HTTP Range** trong bộ tự động cập nhật macOS và **8 luồng HTTP Range** trong trình cài đặt nhanh (kèm tự nối lại đúng vị trí nếu rớt mạng) để rút ngắn đáng kể thời gian tải bộ cài đặt.
-- **Cổng Tải Xuống Kênh Đôi & Khởi Tạo Dự Án Trực Tiếp Qua Liên Kết Trợ Lý AI (`0 Credit`):** Bảng tải xuống và hộp thoại đối chiếu mã băm `SHA-256` đồng bộ song song 2 đường dẫn tải (CDN tốc độ cao + GitHub Mirror) cho cả **4 nền tảng** (**macOS Apple Silicon**, **macOS Intel**, **Windows 10/11**, **Linux `.deb` / `.AppImage`**); nút liên kết Trợ Lý AI ngay từ màn hình Tạo mới tạo liên kết `hdaipro://` chế độ khởi tạo giúp trợ lý AI cục bộ nhận diện chính xác phân hệ đang mở và hướng dẫn dựng video từ chủ đề, kịch bản hoặc đường link.
-- **Tự Động Lưu Bản Nháp & Chế Độ Trợ Lý AI Phân Tích Trước Khi Sửa (`0 Credit`):** Khi sao chép liên kết chia sẻ `hdaipro://` từ các xưởng dựng video, ứng dụng tự động lưu đầy đủ các bước đang chỉnh sửa chưa lưu để trợ lý AI đọc đúng trạng thái mới nhất; đồng thời bổ sung quy trình **Phân Tích & Tư Vấn Trước Khi Sửa** (đọc kiểm định 3 cổng và đề xuất 3–5 phương án nâng cấp để bạn chọn trước khi áp dụng) cùng thông báo hướng dẫn kết nối nhanh 1 chạm khi chưa ghép nối trợ lý AI.
-- **Nhận Kịch Bản Video Bán Hàng Từ Web Qua Liên Kết Sâu & Bảng Nhớ Tạm (`0 Credit`):** Hỗ trợ mở thẳng kịch bản sản phẩm từ trang xu hướng trên web về xưởng Video Bán Hàng qua liên kết `hdaipro://` hoặc tự động nhận diện an toàn đúng định dạng mã kịch bản `TP-XXXXXX` trong bảng nhớ tạm (chỉ lọc đúng mã kịch bản, không chuyển tiếp nội dung khác) để khôi phục nhanh vào bảng phân cảnh với `0 Credit`.
+- **Diện mạo thương hiệu mới Hodin (biểu tượng lăng kính Nordic Prism H) & tự động chuyển tiếp dữ liệu liền mạch:** Chính thức nâng cấp tên gọi ứng dụng máy tính sang **Hodin** kèm biểu tượng chữ H tạo hình từ các mặt lăng kính ánh xanh – vàng sắc nét trên thanh Dock macOS, Windows và Linux; khi mở ứng dụng lần đầu sau nâng cấp, Hodin tự động chuyển tiếp nguyên vẹn thiết lập cá nhân, thư mục dự án hiện có, mô hình giọng đọc AI ngoại tuyến đã cài và hỗ trợ song song cả liên kết mở nhanh `hodin://` mới lẫn `hdaipro://` thế hệ cũ mà không ghi đè dữ liệu sẵn có.
+- **Cài đặt trọn bộ AI cục bộ 1 chạm ngay lần đầu mở ứng dụng:** Thanh gợi ý gọn ở lần mở đầu tiên cho phép chọn nhanh gói **Whisper Chuẩn nhất (547 MB)** hoặc **Whisper Nhẹ cho máy yếu (181 MB)** để tự động tải nền phần còn thiếu hoặc bỏ qua để dùng ngay bản Cloud (`0 Credit` khi chạy trên máy).
+- **Chọn nhanh 10 phong cách video & tạo câu lệnh Trợ lý AI 1 chạm (`0 Credit`):** Bổ sung thanh phong cách dựng sẵn ở Bước 1 kèm nút sao chép hướng dẫn tối ưu sẵn cho Trợ lý AI cục bộ, đồng thời thêm hướng dẫn kết nối Trợ lý AI 2 luồng dành riêng cho máy **Mac Intel** (kèm gợi ý tăng tốc đồ họa).
+- **Tự động minh họa cảnh, khóa tư liệu cá nhân (Pexels/Pixabay) & mở nhanh kho dự án:** Tự phân tích nội dung từng phân cảnh trong NoVoice Studio để tìm và tải ảnh/video chất lượng cao về máy trạm, hỗ trợ gắn khóa kho tư liệu cá nhân trong Cài Đặt và truy cập nhanh kho dự án qua nút chuyên dụng hoặc phím tắt `Ctrl+O`.
+- **Kết xuất 60 fps, kết nối nhanh YouTube Thương hiệu & chỉ báo cập nhật mới ở thanh bên:** Nâng cấp động cơ xuất video 60 fps mượt mà hơn, tự kế thừa cấu hình xác thực Google sẵn có khi thêm kênh YouTube mới trong Trung Tâm Đa Kênh, theo dõi tiến độ xuất video theo thời gian thực khi điều khiển qua Trợ lý AI cục bộ và hiển thị cảnh báo trực quan khi bản cập nhật hoặc chính sách cập nhật sắp hết hạn.
+- **Hiển thị sắc nét ngay từ khung hình đầu mẫu thẻ hướng dẫn (`Fixed Step Card`):** Giữ độ tương phản tuyệt đối từ giây mở màn, hiển thị sớm phụ đề dẫn nhập và hỗ trợ tùy chỉnh độ rộng lề khung thẻ cho cả bố cục dọc cao lẫn toàn màn hình.
 
 ### 🛠️ Đã Sửa
 
-- **Nạp ổn định danh mục giọng đọc Vbee trong ứng dụng Desktop (`file://`):** Chuẩn hóa đường dẫn gọi danh mục giọng đọc và hàng đợi tải song song khi chạy ứng dụng đóng gói cục bộ, đảm bảo danh sách giọng đọc và hệ số điểm hiển thị chính xác.
-- **Chống nhiễu báo cáo khi tiến trình GPU Chromium tự phục hồi:** Phân loại đúng mã thoát khôi phục ngữ cảnh đồ họa (`exitCode 34`) và kiểm soát ngưỡng lặp sự cố để giữ cảnh xem trước Video Studio ổn định, không gửi cảnh báo sai khi kết xuất lâu.
-- **Chuẩn hóa nhận diện chế độ vận hành trong gói ứng dụng:** Đảm bảo gói ứng dụng phát hành luôn chạy ở chế độ sản xuất (`production`) và định vị chính xác tài nguyên đóng gói kèm bộ lọc bảo vệ lỗi đầu cuối.
-- **Khóa chặt kiểm tra mã băm `SHA256SUMS.txt` theo chế độ Fail-Closed:** Ngăn chặn rơi ngược sang nguồn từ xa khi kiểm chứng gói cài đặt từ nguồn tùy chỉnh hoặc cục bộ không có bảng mã băm hợp lệ.
+- **Chuẩn hóa âm thanh 4 lớp chống rè & tự hạ nhạc nền khi có giọng đọc:** Làm sạch toàn bộ 70 hiệu ứng âm thanh chuẩn 48 kHz không bị vỡ tiếng, đặt lại mức âm lượng mặc định an toàn, giữ nguyên trạng thái tắt tiếng khi lưu dự án và chuẩn hóa âm lượng đầu ra `-14.0 LUFS / -1.0 dBTP`.
+- **Đồng bộ nạp & lưu dự án cục bộ trong NoVoice Studio:** Chuẩn hóa lưu trữ gốc trên ứng dụng máy tính giúp thao tác chọn tư liệu cảnh, lưu nháp và khôi phục dự án hoạt động mượt mà ngay cả khi không phụ thuộc kết nối web.
+- **Tách bạch rõ trạng thái giọng đọc cục bộ & đám mây kèm thẻ nhắc cài đặt 1 chạm:** Khi chọn giọng VieNeu 48 kHz trên máy chưa cài mô hình ngoại tuyến, ứng dụng hiện thẻ nhắc gọn dẫn thẳng tới trình cài đặt tự động trong Bác Sĩ Hệ Thống để tránh nhầm lẫn với chế độ đám mây.
+- **Ổn định đóng gói & khởi chạy phiên bản dành cho Mac Intel (`x64`):** Khắc phục triệt để tình trạng lẫn thành phần phụ trợ khác kiến trúc khi tạo gói Mac Intel từ máy Apple Silicon, đảm bảo bộ cài Mac Intel hoạt động đồng nhất.
 
 ### 🔄 Thay Đổi
 
-- **Rút gọn thời gian dò tốc độ kênh tải:** Ưu tiên chuyển thẳng sang CDN chính khi tốc độ đạt ngưỡng ổn định và lưu đệm ngắn hạn trạng thái kết nối để màn hình tải xuống phản hồi tức thì.
-- **Siết chặt quy trình kiểm định & đóng gói Desktop đa nền tảng:** Đảm bảo chứng chỉ kiểm định trên máy Apple Silicon luôn đối chiếu khớp phiên bản và bản dựng mới nhất trước khi đóng dấu phát hành.
+- **Siết chặt bảo mật cập nhật tự động đa nền tảng:** Bổ sung xác thực chữ ký số cho chính sách phát hành, kiểm tra an toàn gói ứng dụng macOS trước khi giải nén (chặn liên kết giả mạo) và sẵn sàng cổng hậu kiểm chữ ký Authenticode khi phân phối bộ cài Windows có chứng chỉ số.
+- **Tăng cường bảo vệ luồng tải tư liệu & giới hạn quyền theo từng tác vụ:** Kiểm tra khuôn dữ liệu đầu vào nghiêm ngặt trước khi lưu xuống ổ cứng và giới hạn phạm vi truy cập của từng trợ lý AI cục bộ để bảo vệ an toàn dữ liệu dự án.
 
 ### 🚀 5 Năng Lực Cốt Lõi Trên Mọi Phiên Bản Desktop
 
@@ -153,8 +155,8 @@ Hệ sinh thái được phân tách thành **3 tầng** để bạn chỉ cài 
 
 ### Chuẩn Bị Nhanh Theo 3 Mức Nhu Cầu Sử Dụng
 
-* **Mức 1 · Cơ bản (Dựng ngay 0 phần mềm phụ):** RAM `8 GB` • Ổ cứng trống `2 GB` → Chỉ cài duy nhất **HDAIPro Studio (`~176–194 MB`)**.
-* **Mức 2 · Phổ thông Khuyên dùng (90% người dùng):** RAM `8 GB – 16 GB` • Ổ cứng trống `8 GB – 10 GB` → **HDAIPro Studio** + **Python 3.12.10** + **VC++ x64** (trên Windows mới) + **Google Chrome** + tải 1 chạm **VieNeu (`1.25 GB`)** & **Whisper (`181–547 MB`)**.
+* **Mức 1 · Cơ bản (Dựng ngay 0 phần mềm phụ):** RAM `8 GB` • Ổ cứng trống `2 GB` → Chỉ cài duy nhất **Hodin (`~176–194 MB`)**.
+* **Mức 2 · Phổ thông Khuyên dùng (90% người dùng):** RAM `8 GB – 16 GB` • Ổ cứng trống `8 GB – 10 GB` → **Hodin** + **Python 3.12.10** + **VC++ x64** (trên Windows mới) + **Google Chrome** + tải 1 chạm **VieNeu (`1.25 GB`)** & **Whisper (`181–547 MB`)**.
 * **Mức 3 · Chuyên sâu Studio 4K & Đa ngôn ngữ:** RAM `16 GB – 32 GB+` • Ổ cứng trống `20 GB – 30 GB NVMe` → Bổ sung thêm gói **OmniVoice (`~6.0 GB` cả môi trường PyTorch)** + **NVIDIA Driver CUDA**.
 
 ---
