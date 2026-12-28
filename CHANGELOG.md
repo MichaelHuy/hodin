@@ -6,6 +6,15 @@ Tài liệu này ghi nhận các tính năng mới, cải tiến hiệu năng v�
 
 ---
 
+## [v1.0.7] — 2026-12-28
+
+### ✨ Điểm Mới Trong Phiên Bản v1.0.7
+
+- **Thu giọng kịch bản dài bền bỉ & thư viện âm thanh mở rộng:** Nâng cấp nền tảng giọng đọc AI ngoại tuyến (`VieNeu-TTS 3.9.2`) cùng bộ chuẩn hóa từ mượn tiếng Việt giúp phát âm tự nhiên hơn; bổ sung các hiệu ứng âm thanh và nhạc nền mới trong Host Audio Fast Director, hỗ trợ chia đoạn thông minh, tự động tiếp tục từ dự án đã lưu và đối soát lượt tạo ổn định khi mạng chập chờn.
+- **Nhập tư liệu trực tiếp & liên kết Trợ lý AI cục bộ mượt mà:** Hoàn thiện quy trình đưa ảnh/video từ máy tính vào Host Audio Studio kèm nút sao chép hướng dẫn điều phối 1 chạm đồng bộ Web và Desktop; nâng cấp cầu nối Trợ lý AI cục bộ và khung hiển thị điện ảnh 2K đa Studio giúp thao tác dựng hình và theo dõi kết quả xuất video rõ ràng, chính xác hơn.
+- **Tự gắn khóa kho tư liệu cá nhân (Pexels/Pixabay) & bảo vệ giới hạn truy cập:** Đồng bộ cấu hình khóa tư liệu cá nhân giữa Web và Desktop kèm cơ chế chống quá tải yêu cầu, giúp tìm và lưu tư liệu minh họa nhanh chóng, không gián đoạn.
+- **Cải tiến Video Bán Hàng V3 & trải nghiệm người mới:** Bổ sung luồng hướng dẫn dựng nhanh 5-credit, cải thiện trải nghiệm chọn nhạc nền cá nhân trong Video Studio / NoVoice, hàng đợi nạp dự án ổn định hơn và đồng nhất bảng giá/credits trên toàn bộ ứng dụng.
+
 ## [v1.0.6] — 2026-12-26
 
 ### ✨ Điểm Mới (Mới)
