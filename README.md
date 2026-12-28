@@ -6,7 +6,7 @@
 
 **Phần mềm Sản xuất Video Ngắn Viral 9:16, Phòng Thu Giọng Đọc AI VieNeu 48kHz & Xưởng Phim Đa Tập trên Windows, macOS & Linux**
 
-<kbd>Phiên bản: v1.0.6</kbd> &nbsp; <kbd>Phát hành: 2026-12-26</kbd> &nbsp; <kbd>macOS Silicon (M1+) & Intel (x64)</kbd> &nbsp; <kbd>Windows 10/11 (64-bit)</kbd> &nbsp; <kbd>Linux 64-bit (.deb / .AppImage)</kbd> &nbsp; <kbd>SHA-256 Verified</kbd>
+<kbd>Phiên bản: v1.0.7</kbd> &nbsp; <kbd>Phát hành: 2026-12-28</kbd> &nbsp; <kbd>macOS Silicon (M1+) & Intel (x64)</kbd> &nbsp; <kbd>Windows 10/11 (64-bit)</kbd> &nbsp; <kbd>Linux 64-bit (.deb / .AppImage)</kbd> &nbsp; <kbd>SHA-256 Verified</kbd>
 
 [**📥 Tải Tự Động Theo Máy**](https://vitinhhoangduc.com/download) • [**💎 Bảng Giá & Gói Dịch Vụ**](https://vitinhhoangduc.com/pricing) • [**📋 Nhật Ký Phiên Bản**](./CHANGELOG.md) • [**🛡️ Xác Thực SHA-256**](./SECURITY.md)
 
@@ -14,7 +14,7 @@
 
 <img src="https://vitinhhoangduc.com/images/desktop/hodin-hero-video-studio.png" alt="Giao diện Hodin — NoVoice Video Chữ Động Viral 9:16 & Live Preview" width="100%" />
 
-<sub><em>Giao diện thực tế <strong>Hodin v1.0.6</strong> — Tích hợp động cơ giọng đọc <strong>VieNeu-TTS 48kHz Offline</strong> &amp; kết xuất phần cứng GPU Metal / CUDA.</em></sub>
+<sub><em>Giao diện thực tế <strong>Hodin v1.0.7</strong> — Tích hợp động cơ giọng đọc <strong>VieNeu-TTS 48kHz Offline</strong> &amp; kết xuất phần cứng GPU Metal / CUDA.</em></sub>
 
 </div>
 
@@ -24,19 +24,19 @@
 
 ---
 
-## 📥 Tải Xuống Phiên Bản Chính Thức (`v1.0.6`)
+## 📥 Tải Xuống Phiên Bản Chính Thức (`v1.0.7`)
 
 Bạn có thể tải trực tiếp gói cài đặt phù hợp với máy tính của mình từ bảng dưới đây (**Link 1 · CDN Tốc Độ Cao** khuyên dùng để tải trong vài giây, kèm **Link 2 · Link Thay Thế GitHub Mirror** dự phòng khi mạng nội bộ chặn CDN) hoặc mở [Trang Tải Tự Động Nhận Diện Hệ Điều Hành](https://vitinhhoangduc.com/download):
 
 | Hệ Điều Hành / Kiến Trúc | Link 1 · CDN Tốc Độ Cao (Khuyên dùng) | Link 2 · Link Thay Thế (GitHub Mirror) | Ghi Chú |
 | :--- | :--- | :--- | :--- |
-| 🪟 **Windows 10 / 11 (64-bit Installer)** | [**⚡ Tải nhanh CDN (.exe)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.6/Hodin-win-x64.exe) | [Link thay thế GitHub (.exe)](https://github.com/MichaelHuy/hodin/releases/download/v1.0.6/Hodin-win-x64.exe) | Trình cài đặt chuẩn NSIS hỗ trợ cập nhật tự động |
-| 🍏 **macOS (Apple Silicon · từ M1 trở lên)** | [**⚡ Tải nhanh CDN (.dmg)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.6/Hodin-mac-arm64.dmg) | [Link thay thế GitHub (.dmg)](https://github.com/MichaelHuy/hodin/releases/download/v1.0.6/Hodin-mac-arm64.dmg) | Tối ưu phần cứng GPU Metal tốc độ cao |
-| 💻 **macOS (Chip Intel Core i5 / i7 / i9)** | [**⚡ Tải nhanh CDN (.dmg)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.6/Hodin-mac-x64.dmg) | [Link thay thế GitHub (.dmg)](https://github.com/MichaelHuy/hodin/releases/download/v1.0.6/Hodin-mac-x64.dmg) | Dành cho MacBook / iMac chip Intel 64-bit (macOS 13+) |
-| 🐧 **Linux Ubuntu / Debian / Mint (64-bit)** | [**⚡ Tải nhanh CDN (.deb)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.6/Hodin-linux-x64.deb) | [Link thay thế GitHub (.deb)](https://github.com/MichaelHuy/hodin/releases/download/v1.0.6/Hodin-linux-x64.deb) | Gói `.deb` cài đặt chuẩn APT khuyên dùng |
-| 🐧 **Linux Portable (64-bit AppImage)** | [**⚡ Tải nhanh CDN (.AppImage)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.6/Hodin-linux-x64.AppImage) | [Link thay thế GitHub (.AppImage)](https://github.com/MichaelHuy/hodin/releases/download/v1.0.6/Hodin-linux-x64.AppImage) | Gói `.AppImage` độc lập chạy ngay |
+| 🪟 **Windows 10 / 11 (64-bit Installer)** | [**⚡ Tải nhanh CDN (.exe)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.7/Hodin-win-x64.exe) | [Link thay thế GitHub (.exe)](https://github.com/MichaelHuy/hodin/releases/download/v1.0.7/Hodin-win-x64.exe) | Trình cài đặt chuẩn NSIS hỗ trợ cập nhật tự động |
+| 🍏 **macOS (Apple Silicon · từ M1 trở lên)** | [**⚡ Tải nhanh CDN (.dmg)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.7/Hodin-mac-arm64.dmg) | [Link thay thế GitHub (.dmg)](https://github.com/MichaelHuy/hodin/releases/download/v1.0.7/Hodin-mac-arm64.dmg) | Tối ưu phần cứng GPU Metal tốc độ cao |
+| 💻 **macOS (Chip Intel Core i5 / i7 / i9)** | [**⚡ Tải nhanh CDN (.dmg)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.7/Hodin-mac-x64.dmg) | [Link thay thế GitHub (.dmg)](https://github.com/MichaelHuy/hodin/releases/download/v1.0.7/Hodin-mac-x64.dmg) | Dành cho MacBook / iMac chip Intel 64-bit (macOS 13+) |
+| 🐧 **Linux Ubuntu / Debian / Mint (64-bit)** | [**⚡ Tải nhanh CDN (.deb)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.7/Hodin-linux-x64.deb) | [Link thay thế GitHub (.deb)](https://github.com/MichaelHuy/hodin/releases/download/v1.0.7/Hodin-linux-x64.deb) | Gói `.deb` cài đặt chuẩn APT khuyên dùng |
+| 🐧 **Linux Portable (64-bit AppImage)** | [**⚡ Tải nhanh CDN (.AppImage)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.7/Hodin-linux-x64.AppImage) | [Link thay thế GitHub (.AppImage)](https://github.com/MichaelHuy/hodin/releases/download/v1.0.7/Hodin-linux-x64.AppImage) | Gói `.AppImage` độc lập chạy ngay |
 
-🔗 **Lịch sử phiên bản & Bảng mã băm xác thực (`SHA256SUMS.txt`):** [**Link 1 · SHA256SUMS.txt (CDN)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.6/SHA256SUMS.txt) • [Link 2 · SHA256SUMS.txt (GitHub Mirror)](https://github.com/MichaelHuy/hodin/releases/download/v1.0.6/SHA256SUMS.txt) • [Danh sách Releases](https://github.com/MichaelHuy/hodin/releases) • [CHANGELOG.md](./CHANGELOG.md)
+🔗 **Lịch sử phiên bản & Bảng mã băm xác thực (`SHA256SUMS.txt`):** [**Link 1 · SHA256SUMS.txt (CDN)**](https://releases.vitinhhoangduc.com/desktop/releases/v1.0.7/SHA256SUMS.txt) • [Link 2 · SHA256SUMS.txt (GitHub Mirror)](https://github.com/MichaelHuy/hodin/releases/download/v1.0.7/SHA256SUMS.txt) • [Danh sách Releases](https://github.com/MichaelHuy/hodin/releases) • [CHANGELOG.md](./CHANGELOG.md)
 
 ---
 
@@ -105,28 +105,14 @@ Do bộ cài `Hodin-win-x64.exe` được phân phối qua CDN Edge và GitHub m
 
 ---
 
-## ✨ Điểm Nổi Bật Trong Bản Chính Thức v1.0.6 & Kích Hoạt AI 1 Chạm
+## ✨ Điểm Nổi Bật Trong Bản Chính Thức v1.0.7 & Kích Hoạt AI 1 Chạm
 
-### ✨ Điểm Mới (Mới)
+### ✨ Điểm Mới Trong Phiên Bản v1.0.7
 
-- **Diện mạo thương hiệu mới Hodin (biểu tượng lăng kính Nordic Prism H) & tự động chuyển tiếp dữ liệu liền mạch:** Chính thức nâng cấp tên gọi ứng dụng máy tính sang **Hodin** kèm biểu tượng chữ H tạo hình từ các mặt lăng kính ánh xanh – vàng sắc nét trên thanh Dock macOS, Windows và Linux; khi mở ứng dụng lần đầu sau nâng cấp, Hodin tự động chuyển tiếp nguyên vẹn thiết lập cá nhân, thư mục dự án hiện có, mô hình giọng đọc AI ngoại tuyến đã cài và hỗ trợ song song cả liên kết mở nhanh `hodin://` mới lẫn `hdaipro://` thế hệ cũ mà không ghi đè dữ liệu sẵn có.
-- **Cài đặt trọn bộ AI cục bộ 1 chạm ngay lần đầu mở ứng dụng:** Thanh gợi ý gọn ở lần mở đầu tiên cho phép chọn nhanh gói **Whisper Chuẩn nhất (547 MB)** hoặc **Whisper Nhẹ cho máy yếu (181 MB)** để tự động tải nền phần còn thiếu hoặc bỏ qua để dùng ngay bản Cloud (`0 Credit` khi chạy trên máy).
-- **Chọn nhanh 10 phong cách video & tạo câu lệnh Trợ lý AI 1 chạm (`0 Credit`):** Bổ sung thanh phong cách dựng sẵn ở Bước 1 kèm nút sao chép hướng dẫn tối ưu sẵn cho Trợ lý AI cục bộ, đồng thời thêm hướng dẫn kết nối Trợ lý AI 2 luồng dành riêng cho máy **Mac Intel** (kèm gợi ý tăng tốc đồ họa).
-- **Tự động minh họa cảnh, khóa tư liệu cá nhân (Pexels/Pixabay) & mở nhanh kho dự án:** Tự phân tích nội dung từng phân cảnh trong NoVoice Studio để tìm và tải ảnh/video chất lượng cao về máy trạm, hỗ trợ gắn khóa kho tư liệu cá nhân trong Cài Đặt và truy cập nhanh kho dự án qua nút chuyên dụng hoặc phím tắt `Ctrl+O`.
-- **Kết xuất 60 fps, kết nối nhanh YouTube Thương hiệu & chỉ báo cập nhật mới ở thanh bên:** Nâng cấp động cơ xuất video 60 fps mượt mà hơn, tự kế thừa cấu hình xác thực Google sẵn có khi thêm kênh YouTube mới trong Trung Tâm Đa Kênh, theo dõi tiến độ xuất video theo thời gian thực khi điều khiển qua Trợ lý AI cục bộ và hiển thị cảnh báo trực quan khi bản cập nhật hoặc chính sách cập nhật sắp hết hạn.
-- **Hiển thị sắc nét ngay từ khung hình đầu mẫu thẻ hướng dẫn (`Fixed Step Card`):** Giữ độ tương phản tuyệt đối từ giây mở màn, hiển thị sớm phụ đề dẫn nhập và hỗ trợ tùy chỉnh độ rộng lề khung thẻ cho cả bố cục dọc cao lẫn toàn màn hình.
-
-### 🛠️ Đã Sửa
-
-- **Chuẩn hóa âm thanh 4 lớp chống rè & tự hạ nhạc nền khi có giọng đọc:** Làm sạch toàn bộ 70 hiệu ứng âm thanh chuẩn 48 kHz không bị vỡ tiếng, đặt lại mức âm lượng mặc định an toàn, giữ nguyên trạng thái tắt tiếng khi lưu dự án và chuẩn hóa âm lượng đầu ra `-14.0 LUFS / -1.0 dBTP`.
-- **Đồng bộ nạp & lưu dự án cục bộ trong NoVoice Studio:** Chuẩn hóa lưu trữ gốc trên ứng dụng máy tính giúp thao tác chọn tư liệu cảnh, lưu nháp và khôi phục dự án hoạt động mượt mà ngay cả khi không phụ thuộc kết nối web.
-- **Tách bạch rõ trạng thái giọng đọc cục bộ & đám mây kèm thẻ nhắc cài đặt 1 chạm:** Khi chọn giọng VieNeu 48 kHz trên máy chưa cài mô hình ngoại tuyến, ứng dụng hiện thẻ nhắc gọn dẫn thẳng tới trình cài đặt tự động trong Bác Sĩ Hệ Thống để tránh nhầm lẫn với chế độ đám mây.
-- **Ổn định đóng gói & khởi chạy phiên bản dành cho Mac Intel (`x64`):** Khắc phục triệt để tình trạng lẫn thành phần phụ trợ khác kiến trúc khi tạo gói Mac Intel từ máy Apple Silicon, đảm bảo bộ cài Mac Intel hoạt động đồng nhất.
-
-### 🔄 Thay Đổi
-
-- **Siết chặt bảo mật cập nhật tự động đa nền tảng:** Bổ sung xác thực chữ ký số cho chính sách phát hành, kiểm tra an toàn gói ứng dụng macOS trước khi giải nén (chặn liên kết giả mạo) và sẵn sàng cổng hậu kiểm chữ ký Authenticode khi phân phối bộ cài Windows có chứng chỉ số.
-- **Tăng cường bảo vệ luồng tải tư liệu & giới hạn quyền theo từng tác vụ:** Kiểm tra khuôn dữ liệu đầu vào nghiêm ngặt trước khi lưu xuống ổ cứng và giới hạn phạm vi truy cập của từng trợ lý AI cục bộ để bảo vệ an toàn dữ liệu dự án.
+- **Thu giọng kịch bản dài bền bỉ & thư viện âm thanh mở rộng:** Nâng cấp nền tảng giọng đọc AI ngoại tuyến (`VieNeu-TTS 3.9.2`) cùng bộ chuẩn hóa từ mượn tiếng Việt giúp phát âm tự nhiên hơn; bổ sung các hiệu ứng âm thanh và nhạc nền mới trong Host Audio Fast Director, hỗ trợ chia đoạn thông minh, tự động tiếp tục từ dự án đã lưu và đối soát lượt tạo ổn định khi mạng chập chờn.
+- **Nhập tư liệu trực tiếp & liên kết Trợ lý AI cục bộ mượt mà:** Hoàn thiện quy trình đưa ảnh/video từ máy tính vào Host Audio Studio kèm nút sao chép hướng dẫn điều phối 1 chạm đồng bộ Web và Desktop; nâng cấp cầu nối Trợ lý AI cục bộ và khung hiển thị điện ảnh 2K đa Studio giúp thao tác dựng hình và theo dõi kết quả xuất video rõ ràng, chính xác hơn.
+- **Tự gắn khóa kho tư liệu cá nhân (Pexels/Pixabay) & bảo vệ giới hạn truy cập:** Đồng bộ cấu hình khóa tư liệu cá nhân giữa Web và Desktop kèm cơ chế chống quá tải yêu cầu, giúp tìm và lưu tư liệu minh họa nhanh chóng, không gián đoạn.
+- **Cải tiến Video Bán Hàng V3 & trải nghiệm người mới:** Bổ sung luồng hướng dẫn dựng nhanh 5-credit, cải thiện trải nghiệm chọn nhạc nền cá nhân trong Video Studio / NoVoice, hàng đợi nạp dự án ổn định hơn và đồng nhất bảng giá/credits trên toàn bộ ứng dụng.
 
 ### 🚀 5 Năng Lực Cốt Lõi Trên Mọi Phiên Bản Desktop
 
