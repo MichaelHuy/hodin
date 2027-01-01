@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # Bundled offline fallback; release-version.js keeps this aligned with package.json.
-DEFAULT_RELEASE_TAG="v1.0.7"
+DEFAULT_RELEASE_TAG="v1.0.8"
 
 TMP_DIR=""
 cleanup_tmp_dir() {
