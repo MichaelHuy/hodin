@@ -6,6 +6,16 @@ Tài liệu này ghi nhận các tính năng mới, cải tiến hiệu năng v�
 
 ---
 
+## [v1.0.8] — 2027-01-01
+
+### ✨ Điểm Mới Trong Phiên Bản v1.0.8
+
+- **Trợ lý AI Hỏi Hodin ngay trong xưởng dựng (`Cmd+K` / `Cmd+J`):** Chỉnh sửa kịch bản, tinh chỉnh bố cục và nhận gợi ý tối ưu trực tiếp trên cả 4 xưởng dựng (Video Studio, NoVoice, Video Bán Hàng và Audio/Host Audio) đồng bộ trên Web và Desktop, hỗ trợ xem lại thay đổi an toàn trước khi áp dụng.
+- **Công cụ cắt nhanh Rough-Cut & Kho clip sản phẩm Shop:** Bổ sung quy trình cắt gọn nhịp dựng và lưu trữ tập trung clip sản phẩm ngay trên máy trạm để dễ dàng tái sử dụng cho nhiều video ngắn.
+- **Trung tâm sản phẩm Affiliate, Lịch tin 4 ca & Phòng tin kiểm duyệt 4 cổng:** Nâng cấp quản lý sản phẩm tiếp thị liên kết kèm tác vụ nghiên cứu nền mượt mà, tổ chức biên tập tin tức theo 4 ca trong ngày và quy trình Phòng tin 4 bước giúp kiểm soát chất lượng trước khi xuất bản.
+- **Chế độ trình bày Story Modes & đồng bộ giọng đọc Vbee liền mạch:** Bổ sung các bố cục kể chuyện sinh động, làm gọn bộ chọn giọng đọc và đồng nhất cơ chế tính lượt, khóa cá nhân cũng như bộ nhớ đệm giọng đọc giữa Web và Desktop.
+- **Sửa lỗi hạ nhạc nền hai lần & ổn định đóng gói riêng cho từng kiến trúc máy:** Khắc phục triệt để tình trạng nhạc nền bị nén quá nhỏ khi lồng tiếng, cải thiện độ bền khi tải video đa phần lên mạng xã hội và tách chuẩn xác thành phần nhị phân cho **macOS Apple Silicon (`arm64`)**, **macOS Intel (`x64`)**, **Windows** và **Linux**.
+
 ## [v1.0.7] — 2026-12-28
 
 ### ✨ Điểm Mới Trong Phiên Bản v1.0.7
