@@ -6,6 +6,16 @@ Tài liệu này ghi nhận các tính năng mới, cải tiến hiệu năng v�
 
 ---
 
+## [v1.0.9] — 2027-01-02
+
+### ✨ Điểm Mới Trong Phiên Bản v1.0.9
+
+- **AI Carousel V2 trên Hodin Desktop & xem trước Facebook Feed Mockup:** Thiết kế bộ ảnh trượt nhiều khung kèm cắt mảnh Panorama liền mạch ngay trên máy tính, bổ sung màn hình xem trước bài đăng Facebook (trình chiếu `1/N` và lưới album `1+3`), chấm điểm sẵn sàng lan tỏa, kiểm tra minh bạch nội dung tiếp thị và tùy chọn tạo ảnh nền cục bộ (`0 Credit` trên gói trả phí, kèm lượt dùng thử mỗi ngày trên gói miễn phí).
+- **Trung Tâm Điều Hành Công Việc & Giao Ca ngay trong Social Hub:** Theo dõi chiến dịch nội dung trực quan trên cả Web và Desktop với bảng kéo-thả Kanban, danh mục ca trực hằng ngày, cổng nghiệm thu chất lượng và nhập/xuất tệp `CSV` nhanh chóng.
+- **Trợ lý hướng dẫn theo ngữ cảnh (`? Hỏi AI`), hướng dẫn từng nút bấm & ảnh minh họa 3D Lightbox:** Tích hợp menu hỏi nhanh trợ lý AI theo đúng màn hình đang mở, bổ sung hướng dẫn chi tiết từng thao tác trên giao diện Desktop và làm mới toàn bộ bộ ảnh minh họa 3D sắc nét kèm chế độ phóng to.
+- **Cải tiến trình bày Video Bán Hàng & hiệu ứng nổi bật chữ:** Bổ sung bộ chọn kiểu nhấn chữ sinh động, nâng cấp hiệu ứng hình ảnh bán hàng và tăng cường rà soát đạo diễn thương mại giúp video gọn gàng, thu hút hơn.
+- **Tối ưu khởi động nhanh, đồng bộ báo cáo kinh doanh & gia cố an toàn hệ thống:** Tách tải theo nhu cầu giúp Hodin Desktop mở nhanh nhẹ hơn, bổ sung công cụ đối soát báo cáo kinh doanh dành cho quản trị viên, củng cố bảo vệ hạn mức Credits/ảnh AI và duy trì hoạt động ổn định trên cả **macOS Apple Silicon (`arm64`)**, **macOS Intel (`x64`)**, **Windows** và **Linux**.
+
 ## [v1.0.8] — 2027-01-01
 
 ### ✨ Điểm Mới Trong Phiên Bản v1.0.8
